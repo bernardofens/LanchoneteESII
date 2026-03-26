@@ -1,0 +1,26 @@
+meta {
+  name: Update Order
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:3001/orders/00000000-0000-4000-8000-000000000000
+  body: json
+  auth: none
+}
+
+headers {
+  content-type: application/json
+}
+
+body:json {
+  {
+    "items": [
+      {
+        "productId": "67f9950f8d0f6f8e7a6af001",
+        "quantity": 3
+      }
+    ]
+  }
+}
