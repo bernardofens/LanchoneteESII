@@ -1,0 +1,23 @@
+meta {
+  name: Update Product
+  type: http
+  seq: 5
+}
+
+put {
+  url: http://localhost:3000/products/00000000-0000-4000-8000-000000000000
+  body: json
+  auth: none
+}
+
+headers {
+  content-type: application/json
+}
+
+body:json {
+  {
+    "title": "X-Burger Deluxe",
+    "description": "Bread, beef, cheese and bacon",
+    "price": 29.9
+  }
+}
